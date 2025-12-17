@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Auto Event Scheduler</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+    <h1>📅 Auto Event Scheduler</h1>
+
+    <h3>Add Event</h3>
+    <input type="text" id="eventName" placeholder="Event Name">
+    <input type="time" id="startTime">
+    <input type="time" id="endTime">
+    <button onclick="addEvent()">Add Event</button>
+
+    <h3>Schedule</h3>
+    <button onclick="showSchedule()">Show Updated Schedule</button>
+
+    <div id="results"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
